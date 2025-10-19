@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmark</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="bookmark">
+            <div class="head">
+                <h1>Bookmarker</h1>
+            </div>
+
+            <div class="body">
+                <div class="bookmark-body">
+                    <h2><i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites</h2>
+                    <div class="inputs">
+                        <label for="siteName"><i class="fa-solid fa-book-bookmark"></i> Site Name</label>
+                        <input type="text" id="siteName" placeholder="Bookmark Name" />
+
+                        <label for="siteURL"><i class="fa-solid fa-link"></i> Site URL</label>
+                        <input type="text" id="siteURL" placeholder="Website URL" />
+                    </div>
+                    <button id="submitBtn">Submit</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Index</th>
+                        <th>Website Name</th>
+                        <th>Visit</th>
+                        <th>Devare</th>
+                    </tr>
+                </thead>
+                <tbody id="tableContent"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="box-info" id="boxInfo">
+        <div class="box-content">
+            <h2>Site Name or URL is not valid, please follow the rules below:</h2>
+            <ol>
+                <li>Site name must contain at least 3 characters</li>
+                <li>Site URL must be a valid one (start with https:// for example)</li>
+            </ol>
+            <button id="closeBtn">Close</button>
+        </div>
+    </div>
+
+    <script src="https://kit.fontawesome.com/fe16299b67.js" crossorigin="anonymous"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
